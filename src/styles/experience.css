@@ -1,0 +1,35 @@
+.experience-item {
+    margin-bottom: 20px;
+}
+
+.experience-section .form-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.experience-section .controls {
+    display: flex;
+    justify-content: space-between;
+}
+
+.experience-section .controls .submit{
+    background: rgb(67, 158, 67);
+}
+
+.experience-section .controls .add{
+    background: rgb(83, 83, 167);
+}
+
+.experience-section .controls .remove{
+    background: rgb(216, 71, 71);
+    margin-top: 10px;
+}
+
+.experience-section button{
+    color: white;
+}
+
+.experience-display button{
+    color: white;
+}
+

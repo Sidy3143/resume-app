@@ -1,0 +1,34 @@
+.education-section .form-item{
+    display: flex;
+    flex-direction: column;
+}
+
+.education-section .controls{
+    display: flex;
+    justify-content: space-between;
+}
+
+.education-item {
+    margin-bottom: 20px;
+}
+
+.education-section button{
+    color: white;
+}
+
+.submit{
+    background: rgb(67, 158, 67);
+}
+
+.add{
+    background: rgb(83, 83, 167);
+}
+
+.remove{
+    background: rgb(216, 71, 71);
+    margin-top: 10px;
+}
+
+.education-display button{
+    color: white;
+}

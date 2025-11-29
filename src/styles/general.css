@@ -1,0 +1,19 @@
+.general-section .form {
+    margin-bottom: 10px;
+}
+
+.general-section .form-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.general-section button{
+    margin-top: 10px;
+    color: white;
+    background: rgb(83, 193, 83);
+}
+
+.info-display button{
+    background: rgb(83, 83, 167);
+    color: white;
+}
